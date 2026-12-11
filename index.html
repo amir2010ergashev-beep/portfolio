@@ -14,12 +14,12 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"Person","name":"Амир","jobTitle":"Разработчик Telegram-ботов","address":{"@type":"PostalAddress","addressCountry":"UZ"},"telephone":"+998998802569","url":"https://t.me/Bldlsisij","knowsAbout":["Telegram-боты","боты доставки","ИИ-продавцы","Click","Payme"]},
 {"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Сколько стоит бот?","acceptedAnswer":{"@type":"Answer","text":"Ориентиры: разработка от 700 000 до 2 000 000 сум разово и подписка от 150 000 до 350 000 сум в месяц. Сейчас на первые заказы скидка 60% на разработку. Итоговую цену считаю по функциям, которые мы обсудим, и фиксирую до начала работы."}},
-{"@type":"Question","name":"Как проходит оплата?","acceptedAnswer":{"@type":"Answer","text":"Двумя частями: 50% предоплаты после обсуждения деталей и 50% после проверки бота на практике, если он вам нравится. Подписка начинается после запуска."}},
+{"@type":"Question","name":"Сколько стоит бот?","acceptedAnswer":{"@type":"Answer","text":"Базовый бот стоит 1 200 000 сум разово. Дополнения оплачиваются отдельно: онлайн-оплата Click и Payme +400 000 сум, ИИ-консультант +1 200 000 сум. Ежемесячной подписки нет. Сейчас на первый заказ скидка 20%. Итоговую цену считаю по функциям, которые мы обсудим, и фиксирую до начала работы."}},
+{"@type":"Question","name":"Как проходит оплата?","acceptedAnswer":{"@type":"Answer","text":"Двумя частями: 50% предоплаты после обсуждения деталей и 50% после проверки бота на практике, если он вам нравится."}},
 {"@type":"Question","name":"Сколько времени займёт запуск?","acceptedAnswer":{"@type":"Answer","text":"Бот начинает работать с вашими клиентами примерно через 1–2 недели: 1–2 дня на обсуждение, 2–3 дня на структуру и до недели на разработку. Потом около недели проверяем его на практике. Точный срок называю после обсуждения."}},
 {"@type":"Question","name":"Что если в боте найдётся ошибка?","acceptedAnswer":{"@type":"Answer","text":"Это входит в гарантию: все ошибки, которые появятся в работе бота, исправляю бесплатно."}},
-{"@type":"Question","name":"Нужен ли мне сервер?","acceptedAnswer":{"@type":"Answer","text":"Нет. Бот работает круглосуточно на моём сервере, его стоимость входит в подписку. Если нужен отдельный сервер, подключу и его."}},
-{"@type":"Question","name":"Сколько стоит ИИ?","acceptedAnswer":{"@type":"Answer","text":"ИИ оплачивается по факту: примерно от 150 до 5 000 сум за диалог, в зависимости от модели. Модель выбираем под бюджет, а дневной лимит не даст выйти за рамки: если он исчерпан, бот продолжит работать на кнопках."}},
+{"@type":"Question","name":"Нужен ли мне сервер?","acceptedAnswer":{"@type":"Answer","text":"Да, чтобы бот работал круглосуточно. Сервер вы оплачиваете напрямую хостингу каждый месяц, а я помогу выбрать выгодный тариф и всё настрою."}},
+{"@type":"Question","name":"Сколько стоит ИИ?","acceptedAnswer":{"@type":"Answer","text":"ИИ вы оплачиваете сервису напрямую по факту: примерно от 150 до 5 000 сум за диалог, в зависимости от модели. Модель выбираем под бюджет, а дневной лимит не даст выйти за рамки: если он исчерпан, бот продолжит работать на кнопках."}},
 {"@type":"Question","name":"Смогу ли я сам менять цены и тексты?","acceptedAnswer":{"@type":"Answer","text":"Да. Цены, товары, тексты и часы работы меняются в админке прямо в Telegram, каталог можно загрузить ещё и через Excel. Программист для этого не нужен."}},
 {"@type":"Question","name":"На каких языках говорит бот?","acceptedAnswer":{"@type":"Answer","text":"На узбекском (латиница) и русском. Клиент выбирает язык сам, все тексты переведены."}}
 ]}]}
@@ -225,7 +225,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <header class="nav" aria-label="Навигация">
   <a class="brand" href="#hero"><span class="ru">Амир</span><span class="uz">Amir</span> <small style="font:500 14px Onest,sans-serif;color:var(--mute)"><span class="ru">Telegram-боты</span><span class="uz">Telegram-botlar</span></small></a>
   <nav class="links" aria-label="Разделы">
-    <a href="#cases"><span class="ru">Кейсы</span><span class="uz">Loyihalar</span></a>
+    <a href="#cases"><span class="ru">Примеры</span><span class="uz">Namunalar</span></a>
     <a href="#prices"><span class="ru">Цены</span><span class="uz">Narxlar</span></a>
     <a href="#process"><span class="ru">Как работаю</span><span class="uz">Ish tartibi</span></a>
     <a href="#faq">FAQ</a>
@@ -238,7 +238,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <main>
 <section class="hero" id="hero">
   <div class="wrap">
-    <a class="badge" href="#prices"><span class="dot"></span><span class="ru">−60% на первые заказы</span><span class="uz">Birinchi buyurtmalarga −60%</span></a>
+    <a class="badge" href="#prices"><span class="dot"></span><span class="ru">−20% на первый заказ</span><span class="uz">Birinchi buyurtmaga −20%</span></a>
     <h1>
       <span class="sr ru">Telegram-боты для бизнеса в Узбекистане: принимают заказы, продают, собирают заявки и записывают клиентов</span>
       <span class="sr uz">O‘zbekistondagi biznes uchun Telegram-botlar: buyurtma oladi, sotadi, ariza yig‘adi va mijozlarni yozib oladi</span>
@@ -249,24 +249,24 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
       <p><span class="ru">Я <b>Амир</b>, делаю ботов для бизнеса в Узбекистане: доставка, продажи с ИИ, заявки, запись. Каждый бот говорит на узбекском и русском и работает круглосуточно.</span><span class="uz">Men <b>Amir</b>, O‘zbekistondagi biznes uchun bot yarataman: yetkazib berish, AI bilan sotuv, arizalar, yozilish. Har bir bot o‘zbek va rus tillarida gaplashadi va kechayu kunduz ishlaydi.</span></p>
       <div class="acts">
         <a class="btn pri" href="#contact"><span class="ru">Обсудить проект</span><span class="uz">Loyihani muhokama qilish</span><span class="ar" aria-hidden="true">→</span></a>
-        <a class="btn sec" href="#cases"><span class="ru">Смотреть кейсы</span><span class="uz">Loyihalarni ko‘rish</span></a>
+        <a class="btn sec" href="#cases"><span class="ru">Как работают боты</span><span class="uz">Botlar qanday ishlaydi</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<a class="ribbon" href="#prices" aria-label="Скидка 60% на первые заказы / Birinchi buyurtmalarga 60% chegirma">
+<a class="ribbon" href="#prices" aria-label="Скидка 20% на первый заказ / Birinchi buyurtmaga 20% chegirma">
   <div class="in" aria-hidden="true">
-    <div class="track ru"><span>−60% на первые заказы ✦</span><span>скидка на разработку ✦</span><span>−60% на первые заказы ✦</span><span>скидка на разработку ✦</span><span>−60% на первые заказы ✦</span><span>скидка на разработку ✦</span><span>−60% на первые заказы ✦</span><span>скидка на разработку ✦</span></div>
-    <div class="track uz"><span>Birinchi buyurtmalarga −60% ✦</span><span>ishlab chiqishga chegirma ✦</span><span>Birinchi buyurtmalarga −60% ✦</span><span>ishlab chiqishga chegirma ✦</span><span>Birinchi buyurtmalarga −60% ✦</span><span>ishlab chiqishga chegirma ✦</span><span>Birinchi buyurtmalarga −60% ✦</span><span>ishlab chiqishga chegirma ✦</span></div>
+    <div class="track ru"><span>−20% на первый заказ ✦</span><span>без ежемесячной подписки ✦</span><span>−20% на первый заказ ✦</span><span>без ежемесячной подписки ✦</span><span>−20% на первый заказ ✦</span><span>без ежемесячной подписки ✦</span><span>−20% на первый заказ ✦</span><span>без ежемесячной подписки ✦</span></div>
+    <div class="track uz"><span>Birinchi buyurtmaga −20% ✦</span><span>oylik obunasiz ✦</span><span>Birinchi buyurtmaga −20% ✦</span><span>oylik obunasiz ✦</span><span>Birinchi buyurtmaga −20% ✦</span><span>oylik obunasiz ✦</span><span>Birinchi buyurtmaga −20% ✦</span><span>oylik obunasiz ✦</span></div>
   </div>
 </a>
 
 <section class="sec" id="cases">
   <div class="wrap">
     <div class="head rv">
-      <h2><span class="ru">Проекты</span><span class="uz">Loyihalar</span></h2>
-      <p><span class="ru">Мои боты на примере вымышленных компаний: код и функции настоящие. Каждого бота делаю под клиента: что он будет уметь, решаем вместе, поэтому ваш бот может заметно отличаться от этих примеров.</span><span class="uz">Botlarim o‘ylab topilgan kompaniyalar misolida: kod va funksiyalar haqiqiy. Har bir botni mijozga moslab yarataman: u nimalarni qila olishini birga hal qilamiz, shuning uchun sizning botingiz bu misollardan ancha farq qilishi mumkin.</span></p>
+      <h2><span class="ru">Как работают боты</span><span class="uz">Botlar qanday ishlaydi</span></h2>
+      <p><span class="ru">Наглядные примеры того, как работают такие боты. Каждого бота делаю под клиента: что он будет уметь, решаем вместе, поэтому ваш бот может отличаться от этих примеров.</span><span class="uz">Bunday botlar qanday ishlashining ko‘rgazmali namunalari. Har bir botni mijozga moslab yarataman: u nimalarni qila olishini birga hal qilamiz, shuning uchun sizning botingiz bu namunalardan farq qilishi mumkin.</span></p>
     </div>
     <div class="bento">
 
@@ -276,7 +276,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
           <button class="snd" type="button" aria-pressed="false" aria-label="Звук / Ovoz"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button>
         </div>
         <div>
-          <span class="tag">Pizza Max · <span class="ru">пример</span><span class="uz">namuna</span></span>
+          <span class="tag"><span class="ru">Доставка еды · пример</span><span class="uz">Ovqat yetkazish · namuna</span></span>
           <h3><span class="ru">Бот доставки</span><span class="uz">Yetkazib berish boti</span></h3>
           <dl>
             <div><dt><span class="ru">Задача</span><span class="uz">Vazifa</span></dt><dd><span class="ru">Заказы приходят в личку и по звонкам, адрес и сумму уточняют вручную.</span><span class="uz">Buyurtmalar lichkaga va qo‘ng‘iroq orqali keladi, manzil va summa qo‘lda aniqlanadi.</span></dd></div>
@@ -292,7 +292,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
           <button class="snd" type="button" aria-pressed="false" aria-label="Звук / Ovoz"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button>
         </div>
         <div>
-          <span class="tag">Glow Cosmetics · <span class="ru">пример</span><span class="uz">namuna</span></span>
+          <span class="tag"><span class="ru">Магазин · пример</span><span class="uz">Do‘kon · namuna</span></span>
           <h3><span class="ru">ИИ-продавец</span><span class="uz">AI-sotuvchi</span></h3>
           <dl>
             <div><dt><span class="ru">Задача</span><span class="uz">Vazifa</span></dt><dd><span class="ru">Клиенты пишут в любое время, а менеджер не успевает ответить всем сразу.</span><span class="uz">Mijozlar istalgan vaqtda yozadi, menejer esa hammaga birdan javob berishga ulgurmaydi.</span></dd></div>
@@ -308,7 +308,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
       <article class="b case l rv">
         <div class="tile">
           <div class="chat anim" id="lq" aria-label="Пример диалога бота-анкеты">
-            <div class="top"><div class="ava">BE</div><div><b>Bright English</b><i>bot</i></div></div>
+            <div class="top"><div class="ava">EN</div><div><b>English Center</b><i>bot</i></div></div>
             <div class="msgs">
               <div class="m s"><span class="ru">Зачем нужен английский?</span><span class="uz">Ingliz tili nima uchun kerak?</span></div>
               <div class="kb s"><span class="ru">Сдать IELTS</span><span class="uz">IELTS topshirish</span><span class="ru">Учёба за рубежом</span><span class="uz">Chet elda o‘qish</span><span class="ru">Свободно говорить</span><span class="uz">Erkin gapirish</span><span class="ru">Школьная программа</span><span class="uz">Maktab dasturi</span></div>
@@ -322,7 +322,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
           </div>
         </div>
         <div>
-          <span class="tag">Bright English · <span class="ru">пример</span><span class="uz">namuna</span></span>
+          <span class="tag"><span class="ru">Сбор заявок · пример</span><span class="uz">Ariza yig‘ish · namuna</span></span>
           <h3><span class="ru">Бот-анкета для заявок</span><span class="uz">Ariza yig‘uvchi bot</span></h3>
           <dl>
             <div><dt><span class="ru">Задача</span><span class="uz">Vazifa</span></dt><dd><span class="ru">Менеджеры тратят время на тех, кто «просто спросить», и пропускают готовых купить.</span><span class="uz">Menejerlar «shunchaki so‘raganlar»ga vaqt sarflaydi va sotib olishga tayyorlarni o‘tkazib yuboradi.</span></dd></div>
@@ -366,15 +366,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   <div class="wrap">
     <div class="head rv">
       <h2><span class="ru">Цены</span><span class="uz">Narxlar</span></h2>
-      <p><span class="ru">Разработка бота под ваш бизнес оплачивается один раз, дальше идёт ежемесячная подписка: сервер, поддержка и обновления.</span><span class="uz">Botni biznesingizga moslab ishlab chiqish bir marta to‘lanadi, keyin oylik obuna: server, qo‘llab-quvvatlash va yangilanishlar.</span></p>
+      <p><span class="ru">Вы платите один раз за базового бота и за те дополнения, которые нужны именно вам. Ежемесячной подписки нет.</span><span class="uz">Siz bir marta asosiy bot va aynan sizga kerak bo‘lgan qo‘shimchalar uchun to‘laysiz. Oylik obuna yo‘q.</span></p>
     </div>
-    <a class="deal rv" href="#contact"><strong>−60%</strong><span><b><span class="ru">на разработку первых заказов</span><span class="uz">birinchi buyurtmalarni ishlab chiqishga</span></b><span class="ru">Скидка действует сейчас, цены ниже уже с её учётом.</span><span class="uz">Chegirma hozir amalda, quyidagi narxlar uni hisobga olgan.</span></span></a>
+    <a class="deal rv" href="#contact"><strong>−20%</strong><span><b><span class="ru">на первый заказ</span><span class="uz">birinchi buyurtmaga</span></b><span class="ru">Скидка действует сейчас, цены ниже уже с её учётом.</span><span class="uz">Chegirma hozir amalda, quyidagi narxlar uni hisobga olgan.</span></span></a>
     <div class="pr3">
-      <div class="b rv"><h3><span class="ru">Анкета или запись</span><span class="uz">So‘rovnoma yoki yozilish</span></h3><p class="old"><s><span class="ru">от 700 000 сум</span><span class="uz">700 000 so‘mdan</span></s><span class="off">−60%</span></p><p class="pz"><span class="ru">от 280 000 сум</span><span class="uz">280 000 so‘mdan</span></p><p class="pm"><span class="ru">разработка, разово</span><span class="uz">ishlab chiqish, bir martalik</span></p><p class="py"><span class="ru">+ от 150 000 сум в месяц</span><span class="uz">+ oyiga 150 000 so‘mdan</span></p><p><span class="ru">Сбор заявок с баллами, запись клиентов на даты, напоминания, Google Таблица.</span><span class="uz">Ball bilan ariza yig‘ish, sanalarga yozish, eslatmalar, Google Sheets.</span></p></div>
-      <div class="b rv"><h3><span class="ru">Бот доставки</span><span class="uz">Yetkazib berish boti</span></h3><p class="old"><s><span class="ru">от 1 500 000 сум</span><span class="uz">1 500 000 so‘mdan</span></s><span class="off">−60%</span></p><p class="pz"><span class="ru">от 600 000 сум</span><span class="uz">600 000 so‘mdan</span></p><p class="pm"><span class="ru">разработка, разово</span><span class="uz">ishlab chiqish, bir martalik</span></p><p class="py"><span class="ru">+ от 280 000 сум в месяц</span><span class="uz">+ oyiga 280 000 so‘mdan</span></p><p><span class="ru">Меню и корзина, доставка по районам, Click и Payme, заказы сотрудникам и курьерам, админка.</span><span class="uz">Menyu va savat, tumanlar bo‘yicha yetkazish, Click va Payme, buyurtmalar xodim va kuryerlarga, admin panel.</span></p></div>
-      <div class="b rv"><h3><span class="ru">ИИ-продавец</span><span class="uz">AI-sotuvchi</span></h3><p class="old"><s><span class="ru">от 2 000 000 сум</span><span class="uz">2 000 000 so‘mdan</span></s><span class="off">−60%</span></p><p class="pz"><span class="ru">от 800 000 сум</span><span class="uz">800 000 so‘mdan</span></p><p class="pm"><span class="ru">разработка, разово</span><span class="uz">ishlab chiqish, bir martalik</span></p><p class="py"><span class="ru">+ от 350 000 сум в месяц + ИИ по факту</span><span class="uz">+ oyiga 350 000 so‘mdan + AI amalda</span></p><p><span class="ru">Консультирует и продаёт по вашему каталогу, передаёт сложные вопросы менеджеру. ИИ стоит примерно 150–5 000 сум за диалог в зависимости от модели, с дневным лимитом.</span><span class="uz">Katalogingiz bo‘yicha maslahat beradi va sotadi, murakkab savollarni menejerga uzatadi. AI modelga qarab bir suhbat uchun taxminan 150–5 000 so‘m turadi, kunlik limit bilan.</span></p></div>
+      <div class="b rv"><h3><span class="ru">Базовый бот</span><span class="uz">Asosiy bot</span></h3><p class="old"><s><span class="ru">1 200 000 сум</span><span class="uz">1 200 000 so‘m</span></s><span class="off">−20%</span></p><p class="pz"><span class="ru">960 000 сум</span><span class="uz">960 000 so‘m</span></p><p class="pm"><span class="ru">разово, без подписки</span><span class="uz">bir martalik, obunasiz</span></p><p class="py"><span class="ru">Полноценный бот для заказов</span><span class="uz">Buyurtmalar uchun to‘liq bot</span></p><p><span class="ru">Меню и каталог, приём заказов и заявок, админка прямо в Telegram, рассылка клиентам, узбекский и русский языки.</span><span class="uz">Menyu va katalog, buyurtma va arizalarni qabul qilish, Telegram’ning o‘zida admin panel, mijozlarga xabar tarqatish, o‘zbek va rus tillari.</span></p></div>
+      <div class="b rv"><h3><span class="ru">Онлайн-оплата</span><span class="uz">Onlayn to‘lov</span></h3><p class="old"><s><span class="ru">+400 000 сум</span><span class="uz">+400 000 so‘m</span></s><span class="off">−20%</span></p><p class="pz"><span class="ru">+320 000 сум</span><span class="uz">+320 000 so‘m</span></p><p class="pm"><span class="ru">дополнение к базовому боту</span><span class="uz">asosiy botga qo‘shimcha</span></p><p class="py"><span class="ru">Click и Payme</span><span class="uz">Click va Payme</span></p><p><span class="ru">Клиент оплачивает заказ прямо в боте, а вы получаете уже оплаченный заказ.</span><span class="uz">Mijoz buyurtmani botning o‘zida to‘laydi, siz esa to‘langan buyurtmani olasiz.</span></p></div>
+      <div class="b rv"><h3><span class="ru">ИИ-консультант</span><span class="uz">AI-maslahatchi</span></h3><p class="old"><s><span class="ru">+1 200 000 сум</span><span class="uz">+1 200 000 so‘m</span></s><span class="off">−20%</span></p><p class="pz"><span class="ru">+960 000 сум</span><span class="uz">+960 000 so‘m</span></p><p class="pm"><span class="ru">дополнение к базовому боту</span><span class="uz">asosiy botga qo‘shimcha</span></p><p class="py"><span class="ru">Отвечает клиентам 24/7</span><span class="uz">Mijozlarga 24/7 javob beradi</span></p><p><span class="ru">Отвечает на вопросы о товарах, доставке и оплате по вашему каталогу, сложные вопросы передаёт вам.</span><span class="uz">Katalogingiz bo‘yicha mahsulot, yetkazib berish va to‘lov haqidagi savollarga javob beradi, murakkab savollarni sizga uzatadi.</span></p></div>
     </div>
-    <p class="note"><span class="ru">Это ориентиры для типовых ботов. Каждого бота делаю под клиента, поэтому итоговая цена зависит от функций, которые мы обсудим. Её фиксируем до начала работы.</span><span class="uz">Bu odatiy botlar uchun mo‘ljal. Har bir botni mijozga moslab yarataman, shuning uchun yakuniy narx kelishilgan funksiyalarga bog‘liq. Uni ish boshlanishidan oldin belgilaymiz.</span></p>
+    <p class="note"><span class="ru">Другие дополнения (ИИ, который сам оформляет заказы, связка с CRM или Google Таблицей) считаю после обсуждения. Сервер и ИИ вы оплачиваете напрямую сервисам, а я помогу выбрать выгодный тариф. Итоговую цену фиксируем до начала работы.</span><span class="uz">Boshqa qo‘shimchalar (buyurtmani o‘zi rasmiylashtiradigan AI, CRM yoki Google Sheets bilan bog‘lash) narxini muhokamadan keyin hisoblayman. Server va AI uchun xizmatlarning o‘ziga to‘g‘ridan-to‘g‘ri to‘laysiz, men esa foydali tarifni tanlashga yordam beraman. Yakuniy narxni ish boshlanishidan oldin belgilaymiz.</span></p>
   </div>
 </section>
 
@@ -418,12 +418,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
       <p><span class="ru">Про цену, сроки, сервер и ИИ.</span><span class="uz">Narx, muddat, server va AI haqida.</span></p>
     </div>
     <div class="faq">
-      <details class="rv"><summary><span class="ru">Сколько стоит бот?</span><span class="uz">Bot qancha turadi?</span></summary><p><span class="ru">Ориентиры: разработка от 700 000 до 2 000 000 сум разово и подписка от 150 000 до 350 000 сум в месяц. Сейчас на первые заказы скидка 60% на разработку. Итоговую цену считаю по функциям, которые мы обсудим, и фиксирую до начала работы.</span><span class="uz">Mo‘ljal: ishlab chiqish bir martalik 700 000 dan 2 000 000 so‘mgacha va obuna oyiga 150 000 dan 350 000 so‘mgacha. Hozir birinchi buyurtmalarga ishlab chiqishga 60% chegirma. Yakuniy narxni kelishilgan funksiyalar bo‘yicha hisoblayman va ish boshlanishidan oldin belgilayman.</span></p></details>
-      <details class="rv"><summary><span class="ru">Как проходит оплата?</span><span class="uz">To‘lov qanday amalga oshiriladi?</span></summary><p><span class="ru">Двумя частями: 50% предоплаты после обсуждения деталей и 50% после проверки бота на практике, если он вам нравится. Подписка начинается после запуска.</span><span class="uz">Ikki qismda: tafsilotlar kelishilgach 50% oldindan to‘lov va bot amalda sinovdan o‘tib, sizga yoqsa, qolgan 50%. Obuna ishga tushirilgandan keyin boshlanadi.</span></p></details>
+      <details class="rv"><summary><span class="ru">Сколько стоит бот?</span><span class="uz">Bot qancha turadi?</span></summary><p><span class="ru">Базовый бот стоит 1 200 000 сум разово. Дополнения оплачиваются отдельно: онлайн-оплата Click и Payme +400 000 сум, ИИ-консультант +1 200 000 сум. Ежемесячной подписки нет. Сейчас на первый заказ скидка 20%. Итоговую цену считаю по функциям, которые мы обсудим, и фиксирую до начала работы.</span><span class="uz">Asosiy bot bir martalik 1 200 000 so‘m turadi. Qo‘shimchalar alohida to‘lanadi: Click va Payme orqali onlayn to‘lov +400 000 so‘m, AI-maslahatchi +1 200 000 so‘m. Oylik obuna yo‘q. Hozir birinchi buyurtmaga 20% chegirma. Yakuniy narxni kelishilgan funksiyalar bo‘yicha hisoblayman va ish boshlanishidan oldin belgilayman.</span></p></details>
+      <details class="rv"><summary><span class="ru">Как проходит оплата?</span><span class="uz">To‘lov qanday amalga oshiriladi?</span></summary><p><span class="ru">Двумя частями: 50% предоплаты после обсуждения деталей и 50% после проверки бота на практике, если он вам нравится.</span><span class="uz">Ikki qismda: tafsilotlar kelishilgach 50% oldindan to‘lov va bot amalda sinovdan o‘tib, sizga yoqsa, qolgan 50%.</span></p></details>
       <details class="rv"><summary><span class="ru">Сколько времени займёт запуск?</span><span class="uz">Ishga tushirish qancha vaqt oladi?</span></summary><p><span class="ru">Бот начинает работать с вашими клиентами примерно через 1–2 недели: 1–2 дня на обсуждение, 2–3 дня на структуру и до недели на разработку. Потом около недели проверяем его на практике. Точный срок называю после обсуждения.</span><span class="uz">Bot mijozlaringiz bilan taxminan 1–2 haftada ishlay boshlaydi: muhokama 1–2 kun, tuzilma 2–3 kun va ishlab chiqish 1 haftagacha. Keyin taxminan bir hafta uni amalda sinaymiz. Aniq muddatni muhokamadan keyin aytaman.</span></p></details>
       <details class="rv"><summary><span class="ru">Что если в боте найдётся ошибка?</span><span class="uz">Botda xato chiqsa-chi?</span></summary><p><span class="ru">Это входит в гарантию: все ошибки, которые появятся в работе бота, исправляю бесплатно.</span><span class="uz">Bu kafolatga kiradi: bot ishlashida paydo bo‘lgan barcha xatolarni bepul tuzataman.</span></p></details>
-      <details class="rv"><summary><span class="ru">Нужен ли мне сервер?</span><span class="uz">Menga server kerakmi?</span></summary><p><span class="ru">Нет. Бот работает круглосуточно на моём сервере, его стоимость входит в подписку. Если нужен отдельный сервер, подключу и его.</span><span class="uz">Yo‘q. Bot mening serverimda kechayu kunduz ishlaydi, uning narxi obunaga kiradi. Alohida server kerak bo‘lsa, uni ham ulab beraman.</span></p></details>
-      <details class="rv"><summary><span class="ru">Сколько стоит ИИ?</span><span class="uz">AI qancha turadi?</span></summary><p><span class="ru">ИИ оплачивается по факту: примерно от 150 до 5 000 сум за диалог, в зависимости от модели. Модель выбираем под бюджет, а дневной лимит не даст выйти за рамки: если он исчерпан, бот продолжит работать на кнопках.</span><span class="uz">AI amalda ishlatilganiga qarab to‘lanadi: modelga qarab bir suhbat uchun taxminan 150 dan 5 000 so‘mgacha. Modelni byudjetga qarab tanlaymiz, kunlik limit esa chegaradan chiqishga yo‘l qo‘ymaydi: limit tugasa, bot tugmalar bilan ishlashda davom etadi.</span></p></details>
+      <details class="rv"><summary><span class="ru">Нужен ли мне сервер?</span><span class="uz">Menga server kerakmi?</span></summary><p><span class="ru">Да, чтобы бот работал круглосуточно. Сервер вы оплачиваете напрямую хостингу каждый месяц, а я помогу выбрать выгодный тариф и всё настрою.</span><span class="uz">Ha, bot kechayu kunduz ishlashi uchun. Server uchun har oy xostingga to‘g‘ridan-to‘g‘ri to‘laysiz, men esa foydali tarifni tanlashga yordam beraman va hammasini sozlayman.</span></p></details>
+      <details class="rv"><summary><span class="ru">Сколько стоит ИИ?</span><span class="uz">AI qancha turadi?</span></summary><p><span class="ru">ИИ вы оплачиваете сервису напрямую по факту: примерно от 150 до 5 000 сум за диалог, в зависимости от модели. Модель выбираем под бюджет, а дневной лимит не даст выйти за рамки: если он исчерпан, бот продолжит работать на кнопках.</span><span class="uz">AI uchun xizmatning o‘ziga ishlatilganiga qarab to‘laysiz: modelga qarab bir suhbat uchun taxminan 150 dan 5 000 so‘mgacha. Modelni byudjetga qarab tanlaymiz, kunlik limit esa chegaradan chiqishga yo‘l qo‘ymaydi: limit tugasa, bot tugmalar bilan ishlashda davom etadi.</span></p></details>
       <details class="rv"><summary><span class="ru">Смогу ли я сам менять цены и тексты?</span><span class="uz">Narx va matnlarni o‘zim o‘zgartira olamanmi?</span></summary><p><span class="ru">Да. Цены, товары, тексты и часы работы меняются в админке прямо в Telegram, каталог можно загрузить ещё и через Excel. Программист для этого не нужен.</span><span class="uz">Ha. Narxlar, mahsulotlar, matnlar va ish vaqti Telegram’dagi admin panelda o‘zgartiriladi, katalogni Excel orqali ham yuklash mumkin. Buning uchun dasturchi kerak emas.</span></p></details>
       <details class="rv"><summary><span class="ru">На каких языках говорит бот?</span><span class="uz">Bot qaysi tillarda gaplashadi?</span></summary><p><span class="ru">На узбекском (латиница) и русском. Клиент выбирает язык сам, все тексты переведены.</span><span class="uz">O‘zbek (lotin) va rus tillarida. Mijoz tilni o‘zi tanlaydi, barcha matnlar tarjima qilingan.</span></p></details>
     </div>
@@ -434,7 +434,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   <div class="wrap">
     <div class="head rv">
       <h2><span class="ru">Обсудим вашего бота?</span><span class="uz">Botingizni muhokama qilamizmi?</span></h2>
-      <p class="hotline"><span class="ru">Сейчас на первые заказы скидка 60% на разработку.</span><span class="uz">Hozir birinchi buyurtmalarga ishlab chiqishga 60% chegirma.</span></p>
+      <p class="hotline"><span class="ru">Сейчас на первый заказ скидка 20%.</span><span class="uz">Hozir birinchi buyurtmaga 20% chegirma.</span></p>
     </div>
     <div class="form rv">
       <form id="f" novalidate>
@@ -469,7 +469,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <footer>
   <div class="wrap">
     <span><span class="ru">© 2026 Амир · Telegram-боты для бизнеса · Узбекистан</span><span class="uz">© 2026 Amir · biznes uchun Telegram-botlar · O‘zbekiston</span></span>
-    <span><span class="ru">Pizza Max, Glow Cosmetics и Bright English — вымышленные компании для демонстрации</span><span class="uz">Pizza Max, Glow Cosmetics va Bright English — namoyish uchun o‘ylab topilgan kompaniyalar</span></span>
   </div>
 </footer>
 
